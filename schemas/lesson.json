@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Lesson",
+  "type": "object",
+  "required": ["title", "script", "keywords", "manim_code"],
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Short lesson title"
+    },
+    "script": {
+      "type": "string",
+      "description": "Spoken narration, under ~50 words",
+      "maxLength": 400
+    },
+    "keywords": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Core concept keywords shown on the chalkboard"
+    },
+    "manim_code": {
+      "type": "string",
+      "description": "Complete Manim CE Python with LessonScene: visual diagrams (Lines, Axes, Dots, Arrows, Create/Draw animations). Text() only — no MathTex/LaTeX."
+    }
+  },
+  "additionalProperties": false
+}
