@@ -15,8 +15,10 @@ PROMPTS_DIR = PROJECT_ROOT / "prompts"
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.6-flash")
 TTS_VOICE = os.getenv("TTS_VOICE", "en-US-GuyNeural")
+MAX_SCRIPT_WORDS = int(os.getenv("MAX_SCRIPT_WORDS", "130"))
+TARGET_LESSON_SECONDS = int(os.getenv("TARGET_LESSON_SECONDS", "75"))
 MANIM_QUALITY = os.getenv("MANIM_QUALITY", "l")  # l=480p, m=720p
-MANIM_TIMEOUT_SEC = int(os.getenv("MANIM_TIMEOUT_SEC", "120"))
+MANIM_TIMEOUT_SEC = int(os.getenv("MANIM_TIMEOUT_SEC", "180"))
 
 
 @dataclass

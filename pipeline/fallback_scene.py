@@ -41,5 +41,5 @@ class LessonScene(Scene):
         self.play(GrowFromCenter(dot_a), GrowFromCenter(dot_b), run_time=0.8)
         self.play(Create(arrow), run_time=1.0)
         self.play(FadeIn(kw1), FadeIn(kw2), FadeIn(kw3), Write(caption), run_time=1.5)
-        self.wait(3)
+        self.wait(6)
 '''

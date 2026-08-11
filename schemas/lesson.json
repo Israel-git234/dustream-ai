@@ -10,8 +10,8 @@
     },
     "script": {
       "type": "string",
-      "description": "Spoken narration, under ~50 words",
-      "maxLength": 400
+      "description": "Spoken narration, ~90-130 words for a 60-90 second lesson",
+      "maxLength": 1200
     },
     "keywords": {
       "type": "array",

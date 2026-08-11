@@ -5,3 +5,4 @@ manim>=0.18.0
 moviepy>=2.0.0
 python-dotenv>=1.0.0
 mutagen>=1.47.0
+pypdf>=5.0.0

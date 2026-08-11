@@ -70,9 +70,11 @@ edustream-ai/
 |----------|---------|-------------|
 | `GEMINI_API_KEY` | — | Required. Google AI API key |
 | `GEMINI_MODEL` | `gemini-3.6-flash` | Gemini model name (Interactions API) |
+| `MAX_SCRIPT_WORDS` | `130` | Target narration length (~60–90s video) |
+| `TARGET_LESSON_SECONDS` | `75` | Target Manim scene duration |
 | `TTS_VOICE` | `en-US-GuyNeural` | edge-tts voice |
 | `MANIM_QUALITY` | `l` | Manim quality (`l`, `m`, `h`) |
-| `MANIM_TIMEOUT_SEC` | `120` | Render timeout |
+| `MANIM_TIMEOUT_SEC` | `180` | Render timeout |
 
 ## License
 
